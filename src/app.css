@@ -1,0 +1,37 @@
+/* app.css */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+:root {
+  --brand-violet: #924E7D;
+  --brand-violet-hover: #7a3e66;
+  --brand-violet-light: #f9f0f6;
+  --text-main: #2d2d2d;
+  --transition-smooth: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+body {
+  background-color: #fdfbfd;
+  color: var(--text-main);
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Bubbly Button Base */
+.btn-bubbly {
+  border-radius: 50px;
+  transition: var(--transition-smooth);
+  font-weight: 600;
+}
+
+.btn-bubbly:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 20px rgba(146, 78, 125, 0.2);
+}
+
+/* Smooth Scrolling for anchor links */
+html {
+  scroll-behavior: smooth;
+}
